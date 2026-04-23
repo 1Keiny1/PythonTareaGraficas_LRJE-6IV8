@@ -1,0 +1,9 @@
+﻿nombre,tipo,distancia,radio,masa,lunas,duracion_dia,duracion_traslacion,temperatura,gravedad
+Mercurio,Rocoso,0.39,2439,3.30E+23,0,1407.6,88,167,3.7
+Venus,Rocoso,0.72,6051,4.87E+24,0,5832.5,225,464,8.87
+Tierra,Rocoso,1,6371,5.97E+24,1,24,365,15,9.81
+Marte,Rocoso,1.52,3389,6.42E+23,2,24.6,687,-65,3.71
+Jupiter,Gaseoso,5.2,69911,1.90E+27,95,9.9,4333,-110,24.79
+Saturno,Gaseoso,9.58,58232,5.68E+26,146,10.7,10759,-140,10.44
+Urano,Gigante de hielo,19.2,25362,8.68E+25,27,17.2,30687,-195,8.69
+Neptuno,Gigante de hielo,30.05,24622,1.02E+26,14,16.1,60190,-200,11.15
